@@ -8,9 +8,9 @@ const CHARSET = "charset=utf8";
 const TITLE = "UNIFOOD";
 const MONEDA = "PEN";
 const CLIENT_ID = "";
-const USER_SMTP = "victorfm059@gmail.com";
-const PASS_SMTP = "fglsivmwcevnmito";
-const PUERTO_SMTP = 465;
-const HOST_SMTP = "smtp.gmail.com";
+const USER_SMTP = "";
+const PASS_SMTP = "";
+const PUERTO_SMTP = ;
+const HOST_SMTP = "";
 
 ?>
